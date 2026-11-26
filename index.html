@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuoteWall | Citações inspiradoras</title>
+  <meta name="description" content="Citações inspiradoras aleatórias, com favoritos, compartilhamento e filtro por tema ou autor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1 class="marca">Quote<b>Wall</b></h1>
+    <div class="fonte" role="radiogroup" aria-label="Origem das citações">
+      <button data-fonte="pt" aria-checked="true" role="radio">🇧🇷 Coleção em português</button>
+      <button data-fonte="api" aria-checked="false" role="radio">🌐 API (inglês)</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="palco" aria-live="polite">
+      <figure class="citacao" id="citacao">
+        <blockquote id="texto">…</blockquote>
+        <figcaption><span id="autor"></span><span class="tema" id="tema"></span></figcaption>
+      </figure>
+      <div class="acoes">
+        <button class="redondo" id="fav" aria-pressed="false" aria-label="Favoritar">♡</button>
+        <button class="btn" id="proxima">Nova citação ↻</button>
+        <button class="redondo" id="compartilhar" aria-label="Compartilhar">⤴</button>
+      </div>
+      <p class="status" id="status"></p>
+    </section>
+
+    <section class="filtros" aria-label="Filtros">
+      <div class="temas" id="temas"></div>
+      <label class="busca"><span class="sr">Buscar autor ou palavra</span><input type="search" id="busca" placeholder="Buscar autor ou palavra…"></label>
+    </section>
+
+    <section class="favoritos">
+      <h2>❤️ Favoritas <span id="n-fav">0</span></h2>
+      <ul id="lista-fav"></ul>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="js/citacoes.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
